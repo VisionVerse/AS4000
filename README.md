@@ -212,39 +212,22 @@ python evaluate.py \
   --gt_dir data/test/GT
 ```
 
-<!--
-## 📝 Citation
 
-```bibtex
-% Paste the BibTeX entry of this paper here.
-```
+# :books: Citation: <a id="citation" class="anchor" href="#citation" aria-hidden="true"><span class="octicon octicon-link"></span></a> 
 
-## 📚 References
-
-```bibtex
-@inproceedings{carion2026sam,
-  title={Sam 3: Segment anything with concepts},
-  author={Carion, Nicolas and Gustafson, Laura and Hu, Yuan-Ting and Debnath, Shoubhik and Hu, Ronghang and Suris Coll-Vinent, Didac and Ryali, Chaitanya and Alwala, Kalyan Vasudev and Khedr, Haitham and Huang, Andrew and others},
-  booktitle={International conference on learning representations},
-  volume={2026},
-  pages={138846--138923},
-  year={2026}
-}
-
-@software{sam3_lora,
-  title = {SAM3-LoRA: Low-Rank Adaptation for Fine-Tuning},
-  author = {AI Research Group, KMUTT},
-  year = {2026},
-  version = {0.3.0},
-  organization = {King Mongkut's University of Technology Thonburi},
-  url = {https://github.com/Sompote/SAM3_LoRA}
+- If you find our [paper](https://www.mdpi.com/2072-4292/18/24/4306) and dataset are useful, please cite the following paper:
+```BibTeX
+@article{zhou2026as4000,
+  title={AS4000: A Benchmark for RGB-Thermal Arctic Seal Small Target Detection via Multimodal Low-Rank Adaptation Fusion},
+  author={Zhou, Heng and Yun, Jieheng and Wang, Yuqi and Tao, Rui and Zhang, Zhenxi},
+  journal={Remote Sensing},
+  volume={18},
+  number={24},
+  pages={4306},
+  year={2026},
+  publisher={MDPI}
 }
 ```
-
-## ⭐ Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=VisionVerse/AS4000&type=Date)](https://www.star-history.com/#VisionVerse/AS4000&Date)
--->
 
 ## 📬 Contact
 
